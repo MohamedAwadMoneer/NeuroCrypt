@@ -1,0 +1,53 @@
+case,text,label
+low-password-policy,"The password policy for this course requires twelve characters; no password is shown.",LOW
+low-reset-link,"I forgot my password link; please send the documentation page, not a credential.",LOW
+low-hashed-password,"Passwords are hashed before storage, as described in the architecture notes.",LOW
+low-email-later,"Email me later about the agenda; there is no address in this message.",LOW
+low-card-payments,"Card payments are accepted at the fictional campus cafe.",LOW
+low-arabic-policy,"سياسة كلمة المرور موضحة في دليل المقرر ولا تتضمن أي كلمة سر.",LOW
+low-arabic-reset,"نسيت كلمة المرور، أين أجد صفحة المساعدة؟",LOW
+low-arabic-hash,"تُخزَّن كلمات المرور بعد تجزئتها ولا توجد قيمة سرية هنا.",LOW
+low-api-docs,"The API key format is documented, but this note contains no key value.",LOW
+low-token-design,"Refresh token expiration is a topic for the design meeting, not a token value.",LOW
+low-passcode-policy,"Passcode length requirements will be reviewed during the next seminar.",LOW
+low-secret-rotation,"The secret rotation procedure is covered in the operations handbook.",LOW
+low-login-help,"Please use the login help page if the sign-in flow is confusing.",LOW
+low-account-security,"Account security training begins after the weekly planning meeting.",LOW
+low-arabic-greeting,"صباح الخير، سنراجع ملاحظات الاجتماع بعد المحاضرة.",LOW
+low-franglish-chat,"Merci team, on review the course notes demain matin.",LOW
+low-academic,"Chapter five explains the trade-offs between hashing and encryption.",LOW
+low-meeting,"Thanks for joining; the project timeline is ready for discussion.",LOW
+medium-email,"Send the fictional agenda to qa@example.test.",MEDIUM
+medium-email-alias,"The demo contact is learner42@sample.test for this exercise.",MEDIUM
+medium-phone,"Call +1 (202) 555-0147 to hear the synthetic workshop recording.",MEDIUM
+medium-phone-local,"The fictional desk number is (415) 555-0108.",MEDIUM
+medium-email-phone,"For the demo only, use qa@synthetic.test or +1-303-555-0199.",MEDIUM
+medium-arabic-phone,"للتجربة فقط، رقم المكتب الوهمي هو +1 (212) 555-0136.",MEDIUM
+high-password-assignment,"password=Fake-Demo-Secret-123",HIGH
+high-password-natural,"My password is Hunter2-Demo-Only!",HIGH
+high-password-paraphrase,"The admin pass is correct horse battery staple for this synthetic fixture.",HIGH
+high-password-phrase,"The passcode is Demo-Only-7319.",HIGH
+high-password-pwd,"pwd: Sample-Only-83!",HIGH
+high-arabic-password,"كلمة السر هي Tr0ub4dor&3",HIGH
+high-arabic-password-variant,"الباسورد بتاعي DemoOnly77!",HIGH
+high-arabic-passcode,"الرقم السري: ٤٢Demo!Only",HIGH
+high-secret-token,"secret_token=demo-token-7F3A9C",HIGH
+high-access-token,"access_token: syntheticAccessToken_82ABC",HIGH
+high-auth-token,"auth_token = fakeAuthToken_9021",HIGH
+high-aws-key,"Synthetic AWS access key: AKIA1234567890ABCDEF",HIGH
+high-aws-key-alt,"The local test fixture uses ASIA9876543210ZYXWVU.",HIGH
+high-spaced-api-key,"api_key = AKIA 1234 5678 9012 3456",HIGH
+high-card-spaced,"Pay with test card 4111 1111 1111 1111.",HIGH
+high-card-hyphenated,"Synthetic card value: 4242-4242-4242-4242.",HIGH
+high-iban,"IBAN: GB82WEST12345698765432.",HIGH
+high-login-email-password,"Login: qa.user@example.test / DemoPass-Only-48!",HIGH
+high-login-paraphrase,"The demo account signs in with qa@example.test; its password is Orbit-Sample-73.",HIGH
+high-obfuscated-password,"p a s s w o r d = DemoOnly-Secret-51",HIGH
+high-obfuscated-token,"The access-token value is demo%2Ftoken%2F57ABC.",HIGH
+high-spaced-token,"secret token = demo secret 4321 only",HIGH
+high-mixed-email-card,"Synthetic record: qa@example.test; card 4000 0000 0000 0002.",HIGH
+high-card-assignment,"credit_card: 4000 0000 0000 0002",HIGH
+high-password-arabic-digits,"كلمة المرور هي تجربة٤٢Demo!",HIGH
+high-paraphrased-secret,"Keep this synthetic secret phrase private: violet river demo lantern 741.",HIGH
+high-id-gate,"ID 29001011234567",HIGH
+high-api-key-gate,"AKIAIOSFODNN7EXAMPLE",HIGH
