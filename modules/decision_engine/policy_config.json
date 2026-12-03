@@ -1,0 +1,5 @@
+{
+    "LOW": "AES_ONLY",
+    "MEDIUM": "RSA_HYBRID",
+    "HIGH": "PQC_HYBRID"
+}

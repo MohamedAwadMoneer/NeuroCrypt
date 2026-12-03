@@ -1,0 +1,21 @@
+{
+  "calibration_method": "sigmoid",
+  "dataset_path": "dataset/sensitivity_dataset_v2_augmented.csv",
+  "dataset_row_count": 1660,
+  "dataset_sha256": "3a812971aabd33b1f3c83af1f24e7a2395f1e3313c343cad3b050c572b5a83cf",
+  "model_fit_rows": 1328,
+  "numpy_version": "1.26.4",
+  "random_state": 42,
+  "sklearn_version": "1.9.1",
+  "split_ratios": {
+    "test": 0.2,
+    "train": 0.6,
+    "validation": 0.2
+  },
+  "test_rows": 332,
+  "training_date": "2026-11-26T18:03:04.193487+00:00",
+  "validation_log_loss": {
+    "isotonic": 0.18856156814931835,
+    "sigmoid": 0.17775264186823342
+  }
+}

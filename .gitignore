@@ -1,0 +1,33 @@
+# Secrets / keys
+keys/
+neurocrypt.db
+*.pem
+*.key
+*.bin
+!modules/**/*.bin
+.env
+.env.*
+*.p12
+*.pfx
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+# Caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.hypothesis/
+.mypy_cache/
+.ruff_cache/
+# Env / OS / IDE
+.venv/
+venv/
+.DS_Store
+.idea/
+.vscode/
+*.log
+archive/
+/--name-status -- keys neurocrypt.db
+dataset/
+tests/

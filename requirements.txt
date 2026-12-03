@@ -1,0 +1,12 @@
+cryptography
+hypothesis
+joblib==1.6.0
+numpy==1.26.4
+pandas==2.3.3
+pytest
+scikit-learn==1.9.1
+fastapi
+uvicorn
+httpx
+pillow
+python-multipart
